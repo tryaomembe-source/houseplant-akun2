@@ -1,0 +1,3 @@
+# Python bytecode and caches — the plant keeps memories, the repo does not need to.
+__pycache__/
+*.pyc
